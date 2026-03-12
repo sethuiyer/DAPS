@@ -1,4 +1,6 @@
 # DAPS - Dimensionally Adaptive Prime Search
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fsethuiyer%2FDAPS.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fsethuiyer%2FDAPS?ref=badge_shield)
+
 
 <img src="./LOGO.webp" height="256px" width="256px" alt="DAPS Logo" align="right"/>
 
@@ -175,3 +177,6 @@ That’s your **n‑dimensional, GPU‑ready, prime‑adaptive optimizer**.
 ## License
 
 MIT License - See LICENSE file for details.
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fsethuiyer%2FDAPS.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fsethuiyer%2FDAPS?ref=badge_large)
